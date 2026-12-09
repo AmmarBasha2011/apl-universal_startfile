@@ -1,20 +1,20 @@
 {
-  "name": "universal_startfile",
-  "package": "universal-startfile",
-  "version": "1.0.0",
-  "title": "مكتبة universal_startfile — مكتبة startfile للغة APL للغة APL",
-  "description": "مكتبة startfile للغة APL. كلمات عربية للغة APL تلف حزمة startfile.",
-  "entry": "universal_startfile_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "universal-startfile"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "universal_startfile"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-universal_startfile"
+ "name": "universal_startfile",
+ "package": "universal-startfile",
+ "version": "1.0.0",
+ "title": "مكتبة universal_startfile للغة APL",
+ "description": "مكتبة startfile للغة APL. كلمات عربية للغة APL تلف حزمة startfile.",
+ "entry": "universal_startfile_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "universal-startfile"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "universal_startfile"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-universal_startfile"
 }
