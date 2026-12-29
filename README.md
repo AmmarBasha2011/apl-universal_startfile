@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة universal_startfile للغة APL
 
 مكتبة startfile للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `startfile`.
